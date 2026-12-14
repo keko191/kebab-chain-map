@@ -7,6 +7,13 @@
     "lng": -0.40572400000000003
   },
   {
+    "place_id": "ChIJ41g6MHdZwokRTHi9weGBMNE",
+    "name": "German Doner Kebab",
+    "address": "1001 6th Ave, New York, NY 10018, USA",
+    "lat": 40.7519165,
+    "lng": -73.98646149999999
+  },
+  {
     "place_id": "ChIJVVUVLhebdkgRlapLSpcLINM",
     "name": "German Doner Kebab (GDK)",
     "address": "106 Friar St, Reading RG1 1EP, UK",
@@ -238,6 +245,13 @@
     "lng": -0.025911299999999998
   },
   {
+    "place_id": "ChIJ8xWGWh9hd0gRUZKDPFhpaWE",
+    "name": "German Doner Kebab (GDK)",
+    "address": "33 Granby St, Leicester LE1 6EH, UK",
+    "lat": 52.6338223,
+    "lng": -1.1308650999999998
+  },
+  {
     "place_id": "ChIJD98PufDL3kcR84HNgr9AjAI",
     "name": "German Doner Kebab (GDK)",
     "address": "33 St George's St, Canterbury CT1 2LE, UK",
@@ -392,6 +406,13 @@
     "lng": -0.25636580000000003
   },
   {
+    "place_id": "ChIJuw3lQ5m9cEgRag4tzq2SlkI",
+    "name": "German Doner Kebab (GDK)",
+    "address": "69 New St, Birmingham B2 4DU, UK",
+    "lat": 52.4795455,
+    "lng": -1.9014532
+  },
+  {
     "place_id": "ChIJu4zfeu8FdkgRCnQTUWu9uZg",
     "name": "German Doner Kebab (GDK)",
     "address": "69, 68 St Martin's Ln, London WC2N 4JS, UK",
@@ -411,6 +432,13 @@
     "address": "706 High Rd Leytonstone, Bushwood, London E11 3AJ, UK",
     "lat": 51.569514,
     "lng": 0.0129435
+  },
+  {
+    "place_id": "ChIJVy89SgChc0gRDSEA5eab--8",
+    "name": "German Doner Kebab (GDK)",
+    "address": "758 Christchurch Rd, Bournemouth BH8 8AA, UK",
+    "lat": 50.722075399999994,
+    "lng": -1.865816
   },
   {
     "place_id": "ChIJpY2vZ-8ZdkgRIXGFM9Fgkuk",
